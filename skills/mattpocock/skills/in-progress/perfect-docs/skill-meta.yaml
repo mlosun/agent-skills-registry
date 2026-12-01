@@ -1,0 +1,14 @@
+# skill 级元数据 · 由 scripts 自动维护，请谨慎手改
+
+name: perfect-docs
+source:
+  owner: mattpocock
+  repo: skills
+  category: in-progress
+  path_in_repo: skills/in-progress/perfect-docs
+upstream_branch: main
+upstream_sha: fe3b143d813e0d9f0b22531e4e4c5f239745d643
+version: 1.0.0
+last_synced_at: '2026-12-01'
+risk: clean
+description_zh: ''
