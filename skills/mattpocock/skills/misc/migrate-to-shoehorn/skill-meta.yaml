@@ -7,9 +7,9 @@ source:
   category: misc
   path_in_repo: skills/misc/migrate-to-shoehorn
 upstream_branch: main
-upstream_sha: fe3b143d813e0d9f0b22531e4e4c5f239745d643
-version: 1.0.18
-last_synced_at: '2026-12-01'
+upstream_sha: 58af1d77d729302e277e034758973e42561a63f8
+version: 1.0.19
+last_synced_at: '2026-12-04'
 risk: clean
 description_zh: 将测试文件从 `as` 类型断言迁移到 @total-typescript/shoehorn。当用户提到 shoehorn、想要替换测试中的
   `as`，或需要部分测试数据时使用。
