@@ -7,8 +7,8 @@ source:
   category: engineering
   path_in_repo: skills/engineering/codebase-design
 upstream_branch: main
-upstream_sha: 58af1d77d729302e277e034758973e42561a63f8
-version: 1.0.19
-last_synced_at: '2026-12-04'
+upstream_sha: 4536c43243015826ff5a107fa6379f3f2419ae6c
+version: 1.0.20
+last_synced_at: '2026-12-05'
 risk: clean
 description_zh: 用于设计深度模块的共享词汇。当用户想要设计或改进模块接口、寻找深化机会、决定接缝位置、使代码更可测试或更易于AI导航，或当其他技能需要深度模块词汇时使用。

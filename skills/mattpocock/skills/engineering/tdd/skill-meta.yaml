@@ -7,8 +7,8 @@ source:
   category: engineering
   path_in_repo: skills/engineering/tdd
 upstream_branch: main
-upstream_sha: 58af1d77d729302e277e034758973e42561a63f8
-version: 1.0.19
-last_synced_at: '2026-12-04'
+upstream_sha: 4536c43243015826ff5a107fa6379f3f2419ae6c
+version: 1.0.20
+last_synced_at: '2026-12-05'
 risk: clean
 description_zh: 测试驱动开发。当用户希望以测试优先的方式构建功能或修复错误、提到“红绿重构”或需要集成测试时使用。
