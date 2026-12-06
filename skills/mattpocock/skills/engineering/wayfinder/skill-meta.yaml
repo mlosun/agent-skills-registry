@@ -7,8 +7,8 @@ source:
   category: engineering
   path_in_repo: skills/engineering/wayfinder
 upstream_branch: main
-upstream_sha: 4536c43243015826ff5a107fa6379f3f2419ae6c
-version: 1.0.20
-last_synced_at: '2026-12-05'
+upstream_sha: f72828b1963140a33111a18bb3c4c64ebac305bc
+version: 1.0.21
+last_synced_at: '2026-12-06'
 risk: clean
 description_zh: 将一大块工作（超过一个代理会话所能容纳的量）规划为问题跟踪器上决策工单的共享地图，并逐一解决它们，直到通往目标的路径清晰为止。

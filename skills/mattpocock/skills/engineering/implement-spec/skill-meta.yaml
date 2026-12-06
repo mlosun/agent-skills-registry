@@ -7,8 +7,8 @@ source:
   category: engineering
   path_in_repo: skills/engineering/implement-spec
 upstream_branch: main
-upstream_sha: 4536c43243015826ff5a107fa6379f3f2419ae6c
-version: 1.0.15
-last_synced_at: '2026-12-05'
+upstream_sha: f72828b1963140a33111a18bb3c4c64ebac305bc
+version: 1.0.16
+last_synced_at: '2026-12-06'
 risk: clean
 description_zh: ''
