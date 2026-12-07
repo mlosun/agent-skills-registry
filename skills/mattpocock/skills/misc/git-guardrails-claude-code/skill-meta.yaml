@@ -7,9 +7,9 @@ source:
   category: misc
   path_in_repo: skills/misc/git-guardrails-claude-code
 upstream_branch: main
-upstream_sha: f72828b1963140a33111a18bb3c4c64ebac305bc
-version: 1.0.21
-last_synced_at: '2026-12-06'
+upstream_sha: b2fb44151ea2afdfc7a15b5928eff495285e2dc4
+version: 1.0.22
+last_synced_at: '2026-12-07'
 risk: clean
 description_zh: 设置Claude Code钩子，在执行危险git命令（如push、reset --hard、clean、branch -D等）前进行拦截。当用户希望防止破坏性git操作、添加git安全钩子，或在Claude
   Code中阻止git push/reset时使用。
