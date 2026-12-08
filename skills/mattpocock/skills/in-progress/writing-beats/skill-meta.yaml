@@ -7,8 +7,8 @@ source:
   category: in-progress
   path_in_repo: skills/in-progress/writing-beats
 upstream_branch: main
-upstream_sha: b2fb44151ea2afdfc7a15b5928eff495285e2dc4
-version: 1.0.21
-last_synced_at: '2026-12-07'
+upstream_sha: 9169c92c5e536f285f006f878095963b4afc675e
+version: 1.0.22
+last_synced_at: '2026-12-08'
 risk: clean
 description_zh: ''
