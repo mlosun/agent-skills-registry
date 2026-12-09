@@ -7,8 +7,8 @@ source:
   category: engineering
   path_in_repo: skills/engineering/to-spec
 upstream_branch: main
-upstream_sha: 9169c92c5e536f285f006f878095963b4afc675e
-version: 1.0.23
-last_synced_at: '2026-12-08'
+upstream_sha: 1fffdf0c54d934d4cde43044cdf7477ec5284dfd
+version: 1.0.24
+last_synced_at: '2026-12-09'
 risk: clean
 description_zh: 将当前对话转化为规格说明，并发布到项目问题追踪器中：无需访谈，仅综合你们已讨论的内容。

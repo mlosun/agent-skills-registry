@@ -7,8 +7,8 @@ source:
   category: engineering
   path_in_repo: skills/engineering/prototype
 upstream_branch: main
-upstream_sha: 9169c92c5e536f285f006f878095963b4afc675e
-version: 1.0.23
-last_synced_at: '2026-12-08'
+upstream_sha: 1fffdf0c54d934d4cde43044cdf7477ec5284dfd
+version: 1.0.24
+last_synced_at: '2026-12-09'
 risk: clean
 description_zh: 构建一个一次性原型来回答设计问题。当用户想要验证状态模型或逻辑是否合理，或探索UI应该是什么样子时使用。

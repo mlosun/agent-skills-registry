@@ -7,8 +7,8 @@ source:
   category: engineering
   path_in_repo: skills/engineering/to-tickets
 upstream_branch: main
-upstream_sha: 9169c92c5e536f285f006f878095963b4afc675e
-version: 1.0.23
-last_synced_at: '2026-12-08'
+upstream_sha: 1fffdf0c54d934d4cde43044cdf7477ec5284dfd
+version: 1.0.24
+last_synced_at: '2026-12-09'
 risk: clean
 description_zh: 将计划、规格或当前对话分解为一组曳光弹工单，每个工单声明其阻塞边，并发布到配置的跟踪器（阻塞边以文本形式保存在本地每个工单的一个文件中，或在真实跟踪器上以原生阻塞链接形式呈现）。
