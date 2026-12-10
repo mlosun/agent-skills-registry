@@ -7,8 +7,8 @@ source:
   category: engineering
   path_in_repo: skills/engineering/improve-codebase-architecture
 upstream_branch: main
-upstream_sha: 1fffdf0c54d934d4cde43044cdf7477ec5284dfd
-version: 1.0.24
-last_synced_at: '2026-12-09'
+upstream_sha: de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e
+version: 1.0.25
+last_synced_at: '2026-12-10'
 risk: clean
 description_zh: 扫描代码库以寻找深化机会，将其呈现为可视化HTML报告，然后针对你选择的任一机会进行深入探究。
