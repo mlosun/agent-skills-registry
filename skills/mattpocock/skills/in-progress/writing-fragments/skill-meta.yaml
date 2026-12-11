@@ -7,8 +7,8 @@ source:
   category: in-progress
   path_in_repo: skills/in-progress/writing-fragments
 upstream_branch: main
-upstream_sha: de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e
-version: 1.0.24
-last_synced_at: '2026-12-10'
+upstream_sha: 26fa27ad68141638ee4bc87a99b37dbca79a13da
+version: 1.0.25
+last_synced_at: '2026-12-11'
 risk: clean
 description_zh: ''
