@@ -7,9 +7,9 @@ source:
   category: misc
   path_in_repo: skills/misc/setup-pre-commit
 upstream_branch: main
-upstream_sha: 26fa27ad68141638ee4bc87a99b37dbca79a13da
-version: 1.0.26
-last_synced_at: '2026-12-11'
+upstream_sha: 8497ce434abe59d36dc159ef47d46b4f84912c4f
+version: 1.0.27
+last_synced_at: '2026-12-12'
 risk: clean
 description_zh: 在当前仓库中设置 Husky pre-commit 钩子，配合 lint-staged（Prettier）、类型检查和测试。当用户想要添加
   pre-commit 钩子、设置 Husky、配置 lint-staged，或添加提交时的格式化/类型检查/测试时使用。
