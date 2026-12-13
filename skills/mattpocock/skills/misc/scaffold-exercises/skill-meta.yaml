@@ -7,8 +7,8 @@ source:
   category: misc
   path_in_repo: skills/misc/scaffold-exercises
 upstream_branch: main
-upstream_sha: 8497ce434abe59d36dc159ef47d46b4f84912c4f
-version: 1.0.27
-last_synced_at: '2026-12-12'
+upstream_sha: 7dd7987c1ed67ba8703b93955830fc755546ec21
+version: 1.0.28
+last_synced_at: '2026-12-13'
 risk: clean
 description_zh: 创建包含章节、问题、解答和讲解的练习目录结构，并通过代码检查。当用户想要搭建练习框架、创建练习模板或建立新的课程章节时使用。
