@@ -1,0 +1,14 @@
+# skill 级元数据 · 由 scripts 自动维护，请谨慎手改
+
+name: ea
+source:
+  owner: mattpocock
+  repo: skills
+  category: in-progress
+  path_in_repo: skills/in-progress/ea
+upstream_branch: main
+upstream_sha: 4cf254eb8ad1036500595515332f8b3030c25cce
+version: 1.0.0
+last_synced_at: '2026-12-15'
+risk: clean
+description_zh: ''
