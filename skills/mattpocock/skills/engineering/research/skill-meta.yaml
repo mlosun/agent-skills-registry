@@ -7,9 +7,9 @@ source:
   category: engineering
   path_in_repo: skills/engineering/research
 upstream_branch: main
-upstream_sha: 4cf254eb8ad1036500595515332f8b3030c25cce
-version: 1.0.30
-last_synced_at: '2026-12-15'
+upstream_sha: 0cf239c83ccd814b53e8d526dd7bef0e9a49aca3
+version: 1.0.31
+last_synced_at: '2026-12-16'
 risk: clean
 description_zh: 针对高可信度的一手来源调查问题，并将发现结果以 Markdown 文件形式保存到仓库中。当用户需要研究某个主题、收集文档或 API
   事实，或将阅读工作委托给后台代理时使用。

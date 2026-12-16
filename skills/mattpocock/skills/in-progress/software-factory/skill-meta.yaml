@@ -7,8 +7,8 @@ source:
   category: in-progress
   path_in_repo: skills/in-progress/software-factory
 upstream_branch: main
-upstream_sha: 4cf254eb8ad1036500595515332f8b3030c25cce
-version: 1.0.16
-last_synced_at: '2026-12-15'
+upstream_sha: 0cf239c83ccd814b53e8d526dd7bef0e9a49aca3
+version: 1.0.17
+last_synced_at: '2026-12-16'
 risk: clean
 description_zh: ''
