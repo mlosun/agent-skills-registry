@@ -7,8 +7,8 @@ source:
   category: productivity
   path_in_repo: skills/productivity/to-questionnaire
 upstream_branch: main
-upstream_sha: 0cf239c83ccd814b53e8d526dd7bef0e9a49aca3
-version: 1.0.31
-last_synced_at: '2026-12-16'
+upstream_sha: 61703f8f71d668e40369940cc95e0d758d02e67b
+version: 1.0.32
+last_synced_at: '2026-12-18'
 risk: clean
 description_zh: 将你无法完全回答的决策转化为一份问卷，供他人填写。
