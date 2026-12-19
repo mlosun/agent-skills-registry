@@ -7,8 +7,8 @@ source:
   category: in-progress
   path_in_repo: skills/in-progress/writing-shape
 upstream_branch: main
-upstream_sha: 61703f8f71d668e40369940cc95e0d758d02e67b
-version: 1.0.31
-last_synced_at: '2026-12-18'
+upstream_sha: 349eb107553f051004ac8fb48323ba4e0e804193
+version: 1.0.32
+last_synced_at: '2026-12-19'
 risk: clean
 description_zh: ''
